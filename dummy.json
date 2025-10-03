@@ -1,677 +1,1402 @@
 [
     {
         "id": 1,
-        "name": "Aarav Sharma",
+        "name": "Ishita Gowda",
         "age": 16,
         "gender": "Male",
-        "region": "Karnataka",
-        "sport_preference": "Badminton",
-        "fitness_scores": {
-            "situps": 28,
-            "vertical_jump": 26,
-            "endurance": 245
-        },
-        "overall_fitness_score": 22.48,
-        "explainability": {
-            "angles": "103\u00b0 hip angle",
-            "timings": "2.58s per rep",
-            "reps": 28
-        },
-        "improvement_trend": [
-            27,
-            76,
-            28,
-            22,
-            23
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 2,
-        "name": "Vivaan Patel",
-        "age": 20,
-        "gender": "Male",
-        "region": "Uttar Pradesh",
-        "sport_preference": "Football",
-        "fitness_scores": {
-            "situps": 50,
-            "vertical_jump": 38,
-            "endurance": 315
-        },
-        "overall_fitness_score": 34.93,
-        "explainability": {
-            "angles": "103\u00b0 hip angle",
-            "timings": "2.50s per rep",
-            "reps": 50
-        },
-        "improvement_trend": [
-            28,
-            63,
-            39,
-            52,
-            80
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 3,
-        "name": "Aditya Rao",
-        "age": 18,
-        "gender": "Male",
-        "region": "Rajasthan",
-        "sport_preference": "Hockey",
-        "fitness_scores": {
-            "situps": 20,
-            "vertical_jump": 51,
-            "endurance": 353
-        },
-        "overall_fitness_score": 31.7,
-        "explainability": {
-            "angles": "86\u00b0 hip angle",
-            "timings": "4.89s per rep",
-            "reps": 20
-        },
-        "improvement_trend": [
-            36,
-            71,
-            49,
-            20,
-            34
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 4,
-        "name": "Vihaan Nair",
-        "age": 17,
-        "gender": "Male",
-        "region": "Uttar Pradesh",
-        "sport_preference": "Badminton",
-        "fitness_scores": {
-            "situps": 20,
-            "vertical_jump": 20,
-            "endurance": 175
-        },
-        "overall_fitness_score": 16.62,
-        "explainability": {
-            "angles": "105\u00b0 hip angle",
-            "timings": "2.14s per rep",
-            "reps": 20
-        },
-        "improvement_trend": [
-            47,
-            59,
-            66,
-            74,
-            52
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 5,
-        "name": "Arjun Reddy",
-        "age": 20,
-        "gender": "Male",
-        "region": "Tamil Nadu",
-        "sport_preference": "Kho-Kho",
-        "fitness_scores": {
-            "situps": 37,
-            "vertical_jump": 46,
-            "endurance": 108
-        },
-        "overall_fitness_score": 31.12,
-        "explainability": {
-            "angles": "87\u00b0 hip angle",
-            "timings": "2.34s per rep",
-            "reps": 37
-        },
-        "improvement_trend": [
-            48,
-            74,
-            70,
-            45,
-            80
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 6,
-        "name": "Krishna Iyer",
-        "age": 20,
-        "gender": "Male",
-        "region": "Tamil Nadu",
-        "sport_preference": "Athletics",
-        "fitness_scores": {
-            "situps": 20,
-            "vertical_jump": 65,
-            "endurance": 876
-        },
-        "overall_fitness_score": 45.14,
-        "explainability": {
-            "angles": "66\u00b0 hip angle",
-            "timings": "1.83s per rep",
-            "reps": 20
-        },
-        "improvement_trend": [
-            43,
-            45,
-            62,
-            43,
-            40
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 7,
-        "name": "Ishaan Gupta",
-        "age": 17,
-        "gender": "Male",
-        "region": "Karnataka",
-        "sport_preference": "Football",
-        "fitness_scores": {
-            "situps": 47,
-            "vertical_jump": 28,
-            "endurance": 732
-        },
-        "overall_fitness_score": 36.28,
-        "explainability": {
-            "angles": "96\u00b0 hip angle",
-            "timings": "4.96s per rep",
-            "reps": 47
-        },
-        "improvement_trend": [
-            48,
-            64,
-            38,
-            43,
-            22
-        ],
-        "cheat_flag": true
-    },
-    {
-        "id": 8,
-        "name": "Kabir Menon",
-        "age": 18,
-        "gender": "Male",
-        "region": "West Bengal",
-        "sport_preference": "Football",
+        "region": "Maharashtra",
+        "sport_preference": "Table Tennis",
         "fitness_scores": {
             "situps": 27,
-            "vertical_jump": 50,
-            "endurance": 382
+            "vertical_jump": 34,
+            "endurance": 220
         },
-        "overall_fitness_score": 33.83,
+        "overall_fitness_score": 12.56,
         "explainability": {
-            "angles": "119\u00b0 hip angle",
-            "timings": "4.23s per rep",
+            "angles": "119\u00b0 knee angle",
+            "timings": "2.59s per rep",
             "reps": 27
         },
         "improvement_trend": [
-            58,
-            71,
-            34,
-            46,
-            35
-        ],
-        "cheat_flag": true
-    },
-    {
-        "id": 9,
-        "name": "Rohan Deshmukh",
-        "age": 16,
-        "gender": "Male",
-        "region": "Tamil Nadu",
-        "sport_preference": "Football",
-        "fitness_scores": {
-            "situps": 36,
-            "vertical_jump": 57,
-            "endurance": 582
-        },
-        "overall_fitness_score": 42.33,
-        "explainability": {
-            "angles": "118\u00b0 hip angle",
-            "timings": "4.83s per rep",
-            "reps": 36
-        },
-        "improvement_trend": [
-            61,
-            44,
-            65,
-            54,
-            53
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 10,
-        "name": "Aryan Singh",
-        "age": 20,
-        "gender": "Male",
-        "region": "Tamil Nadu",
-        "sport_preference": "Football",
-        "fitness_scores": {
-            "situps": 12,
-            "vertical_jump": 43,
-            "endurance": 302
-        },
-        "overall_fitness_score": 25.33,
-        "explainability": {
-            "angles": "77\u00b0 hip angle",
-            "timings": "1.98s per rep",
-            "reps": 12
-        },
-        "improvement_trend": [
-            57,
-            53,
-            56,
-            38,
-            61
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 11,
-        "name": "Aanya Kapoor",
-        "age": 16,
-        "gender": "Female",
-        "region": "Rajasthan",
-        "sport_preference": "Hockey",
-        "fitness_scores": {
-            "situps": 13,
-            "vertical_jump": 22,
-            "endurance": 268
-        },
-        "overall_fitness_score": 16.72,
-        "explainability": {
-            "angles": "93\u00b0 hip angle",
-            "timings": "1.30s per rep",
-            "reps": 13
-        },
-        "improvement_trend": [
-            55,
-            52,
-            32,
-            64,
-            34
-        ],
-        "cheat_flag": true
-    },
-    {
-        "id": 12,
-        "name": "Anika Mehta",
-        "age": 13,
-        "gender": "Female",
-        "region": "Delhi",
-        "sport_preference": "Football",
-        "fitness_scores": {
-            "situps": 33,
-            "vertical_jump": 58,
-            "endurance": 444
-        },
-        "overall_fitness_score": 39.76,
-        "explainability": {
-            "angles": "116\u00b0 hip angle",
-            "timings": "4.00s per rep",
-            "reps": 33
-        },
-        "improvement_trend": [
-            71,
-            34,
-            52,
-            38,
-            45
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 13,
-        "name": "Diya Choudhary",
-        "age": 20,
-        "gender": "Female",
-        "region": "Delhi",
-        "sport_preference": "Kabaddi",
-        "fitness_scores": {
-            "situps": 23,
-            "vertical_jump": 51,
-            "endurance": 683
-        },
-        "overall_fitness_score": 37.55,
-        "explainability": {
-            "angles": "110\u00b0 hip angle",
-            "timings": "3.39s per rep",
-            "reps": 23
-        },
-        "improvement_trend": [
-            29,
-            57,
-            55,
-            28,
-            75
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 14,
-        "name": "Ira Pillai",
-        "age": 22,
-        "gender": "Female",
-        "region": "Maharashtra",
-        "sport_preference": "Wrestling",
-        "fitness_scores": {
-            "situps": 48,
-            "vertical_jump": 63,
-            "endurance": 271
-        },
-        "overall_fitness_score": 43.66,
-        "explainability": {
-            "angles": "68\u00b0 hip angle",
-            "timings": "2.20s per rep",
-            "reps": 48
-        },
-        "improvement_trend": [
-            72,
-            66,
-            20,
-            34,
-            20
-        ],
-        "cheat_flag": true
-    },
-    {
-        "id": 15,
-        "name": "Myra Joshi",
-        "age": 20,
-        "gender": "Female",
-        "region": "Delhi",
-        "sport_preference": "Kho-Kho",
-        "fitness_scores": {
-            "situps": 11,
-            "vertical_jump": 69,
-            "endurance": 195
-        },
-        "overall_fitness_score": 33.83,
-        "explainability": {
-            "angles": "73\u00b0 hip angle",
-            "timings": "4.23s per rep",
-            "reps": 11
-        },
-        "improvement_trend": [
-            45,
-            67,
+            79,
+            60,
             39,
-            73,
-            33
+            37,
+            28
         ],
-        "cheat_flag": false
+        "cheat_flag": false,
+        "contact_number": "6494669317"
     },
     {
-        "id": 16,
-        "name": "Sara Kulkarni",
-        "age": 21,
-        "gender": "Female",
-        "region": "Uttar Pradesh",
-        "sport_preference": "Kabaddi",
+        "id": 2,
+        "name": "Arjun Iyer",
+        "age": 16,
+        "gender": "Male",
+        "region": "Rajasthan",
+        "sport_preference": "Cricket",
         "fitness_scores": {
-            "situps": 50,
-            "vertical_jump": 59,
-            "endurance": 259
+            "situps": 24,
+            "vertical_jump": 35,
+            "endurance": 289
         },
-        "overall_fitness_score": 42.48,
+        "overall_fitness_score": 15.98,
         "explainability": {
-            "angles": "61\u00b0 hip angle",
-            "timings": "4.40s per rep",
-            "reps": 50
+            "angles": "95\u00b0 hip angle",
+            "timings": "2.36s per rep",
+            "reps": 24
         },
         "improvement_trend": [
-            26,
-            28,
             77,
-            21,
-            70
+            20,
+            65,
+            23,
+            37
         ],
-        "cheat_flag": false
+        "cheat_flag": false,
+        "contact_number": "6123492488"
     },
     {
-        "id": 17,
-        "name": "Navya Bansal",
-        "age": 21,
-        "gender": "Female",
-        "region": "Delhi",
-        "sport_preference": "Badminton",
+        "id": 3,
+        "name": "Krishna Kulkarni",
+        "age": 16,
+        "gender": "Male",
+        "region": "Kerala",
+        "sport_preference": "Basketball",
         "fitness_scores": {
-            "situps": 39,
-            "vertical_jump": 25,
-            "endurance": 965
+            "situps": 27,
+            "vertical_jump": 31,
+            "endurance": 218
         },
-        "overall_fitness_score": 36.17,
+        "overall_fitness_score": 12.37,
+        "explainability": {
+            "angles": "120\u00b0 knee angle",
+            "timings": "2.98s per rep",
+            "reps": 27
+        },
+        "improvement_trend": [
+            80,
+            54,
+            76,
+            47,
+            56
+        ],
+        "cheat_flag": false,
+        "contact_number": "7850756095"
+    },
+    {
+        "id": 4,
+        "name": "Aadhya Verma",
+        "age": 14,
+        "gender": "Female",
+        "region": "Tamil Nadu",
+        "sport_preference": "Basketball",
+        "fitness_scores": {
+            "situps": 21,
+            "vertical_jump": 31,
+            "endurance": 262
+        },
+        "overall_fitness_score": 14.45,
         "explainability": {
             "angles": "114\u00b0 hip angle",
-            "timings": "3.27s per rep",
-            "reps": 39
+            "timings": "2.81s per rep",
+            "reps": 21
         },
         "improvement_trend": [
-            34,
-            40,
+            27,
             49,
+            48,
             59,
-            77
+            39
         ],
-        "cheat_flag": false
+        "cheat_flag": false,
+        "contact_number": "8429636243"
     },
     {
-        "id": 18,
-        "name": "Pari Malhotra",
-        "age": 20,
-        "gender": "Female",
-        "region": "Delhi",
+        "id": 5,
+        "name": "Prisha Iyer",
+        "age": 18,
+        "gender": "Male",
+        "region": "Gujarat",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 22,
+            "vertical_jump": 30,
+            "endurance": 269
+        },
+        "overall_fitness_score": 14.79,
+        "explainability": {
+            "angles": "91\u00b0 knee angle",
+            "timings": "2.34s per rep",
+            "reps": 22
+        },
+        "improvement_trend": [
+            66,
+            37,
+            51,
+            70,
+            55
+        ],
+        "cheat_flag": false,
+        "contact_number": "7614760041"
+    },
+    {
+        "id": 6,
+        "name": "Riya Naidu",
+        "age": 18,
+        "gender": "Male",
+        "region": "Karnataka",
         "sport_preference": "Badminton",
         "fitness_scores": {
-            "situps": 30,
-            "vertical_jump": 52,
-            "endurance": 538
+            "situps": 24,
+            "vertical_jump": 33,
+            "endurance": 232
         },
-        "overall_fitness_score": 37.87,
+        "overall_fitness_score": 13.07,
         "explainability": {
-            "angles": "97\u00b0 hip angle",
-            "timings": "1.71s per rep",
+            "angles": "117\u00b0 hip angle",
+            "timings": "2.31s per rep",
+            "reps": 24
+        },
+        "improvement_trend": [
+            31,
+            76,
+            44,
+            74,
+            80
+        ],
+        "cheat_flag": false,
+        "contact_number": "6611775669"
+    },
+    {
+        "id": 7,
+        "name": "Vivaan Iyer",
+        "age": 16,
+        "gender": "Female",
+        "region": "Maharashtra",
+        "sport_preference": "Cricket",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 21,
+            "endurance": 218
+        },
+        "overall_fitness_score": 12.13,
+        "explainability": {
+            "angles": "119\u00b0 hip angle",
+            "timings": "2.87s per rep",
             "reps": 30
         },
         "improvement_trend": [
-            38,
-            55,
-            78,
-            77,
-            78
+            41,
+            67,
+            28,
+            63,
+            26
         ],
-        "cheat_flag": false
+        "cheat_flag": false,
+        "contact_number": "7639857673"
     },
     {
-        "id": 19,
-        "name": "Riya Verma",
-        "age": 22,
-        "gender": "Female",
-        "region": "Delhi",
-        "sport_preference": "Wrestling",
-        "fitness_scores": {
-            "situps": 28,
-            "vertical_jump": 26,
-            "endurance": 335
-        },
-        "overall_fitness_score": 23.82,
-        "explainability": {
-            "angles": "108\u00b0 hip angle",
-            "timings": "1.44s per rep",
-            "reps": 28
-        },
-        "improvement_trend": [
-            61,
-            32,
-            31,
-            78,
-            49
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 20,
-        "name": "Saanvi Mishra",
-        "age": 16,
-        "gender": "Female",
-        "region": "Maharashtra",
-        "sport_preference": "Kabaddi",
-        "fitness_scores": {
-            "situps": 36,
-            "vertical_jump": 62,
-            "endurance": 650
-        },
-        "overall_fitness_score": 45.35,
-        "explainability": {
-            "angles": "60\u00b0 hip angle",
-            "timings": "2.37s per rep",
-            "reps": 36
-        },
-        "improvement_trend": [
-            72,
-            36,
-            21,
-            80,
-            48
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 21,
-        "name": "Tanvi Aggarwal",
-        "age": 14,
-        "gender": "Female",
-        "region": "Karnataka",
-        "sport_preference": "Football",
-        "fitness_scores": {
-            "situps": 37,
-            "vertical_jump": 44,
-            "endurance": 259
-        },
-        "overall_fitness_score": 32.59,
-        "explainability": {
-            "angles": "69\u00b0 hip angle",
-            "timings": "4.68s per rep",
-            "reps": 37
-        },
-        "improvement_trend": [
-            43,
-            60,
-            46,
-            36,
-            65
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 22,
-        "name": "Meera Shukla",
-        "age": 20,
-        "gender": "Female",
-        "region": "Uttar Pradesh",
-        "sport_preference": "Athletics",
-        "fitness_scores": {
-            "situps": 50,
-            "vertical_jump": 46,
-            "endurance": 190
-        },
-        "overall_fitness_score": 36.25,
-        "explainability": {
-            "angles": "102\u00b0 hip angle",
-            "timings": "1.09s per rep",
-            "reps": 50
-        },
-        "improvement_trend": [
-            25,
-            42,
-            29,
-            80,
-            70
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 23,
-        "name": "Kavya Jain",
+        "id": 8,
+        "name": "Rohan Iyer",
         "age": 15,
         "gender": "Female",
         "region": "Tamil Nadu",
-        "sport_preference": "Football",
+        "sport_preference": "Athletics",
         "fitness_scores": {
-            "situps": 45,
-            "vertical_jump": 64,
-            "endurance": 745
+            "situps": 21,
+            "vertical_jump": 24,
+            "endurance": 204
         },
-        "overall_fitness_score": 50.27,
+        "overall_fitness_score": 11.34,
         "explainability": {
-            "angles": "118\u00b0 hip angle",
-            "timings": "4.71s per rep",
-            "reps": 45
+            "angles": "100\u00b0 hip angle",
+            "timings": "2.49s per rep",
+            "reps": 21
+        },
+        "improvement_trend": [
+            70,
+            30,
+            22,
+            34,
+            56
+        ],
+        "cheat_flag": false,
+        "contact_number": "9078632595"
+    },
+    {
+        "id": 9,
+        "name": "Riya Naidu",
+        "age": 18,
+        "gender": "Male",
+        "region": "Gujarat",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 36,
+            "vertical_jump": 21,
+            "endurance": 251
+        },
+        "overall_fitness_score": 13.9,
+        "explainability": {
+            "angles": "118\u00b0 knee angle",
+            "timings": "2.92s per rep",
+            "reps": 36
+        },
+        "improvement_trend": [
+            64,
+            43,
+            49,
+            56,
+            30
+        ],
+        "cheat_flag": false,
+        "contact_number": "8184236285"
+    },
+    {
+        "id": 10,
+        "name": "Rohan Naidu",
+        "age": 18,
+        "gender": "Male",
+        "region": "Gujarat",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 25,
+            "endurance": 224
+        },
+        "overall_fitness_score": 12.55,
+        "explainability": {
+            "angles": "95\u00b0 knee angle",
+            "timings": "2.28s per rep",
+            "reps": 30
+        },
+        "improvement_trend": [
+            45,
+            66,
+            62,
+            66,
+            79
+        ],
+        "cheat_flag": true,
+        "contact_number": "8183203345"
+    },
+    {
+        "id": 11,
+        "name": "Sai Iyer",
+        "age": 18,
+        "gender": "Female",
+        "region": "Rajasthan",
+        "sport_preference": "Basketball",
+        "fitness_scores": {
+            "situps": 23,
+            "vertical_jump": 34,
+            "endurance": 218
+        },
+        "overall_fitness_score": 12.38,
+        "explainability": {
+            "angles": "104\u00b0 knee angle",
+            "timings": "2.69s per rep",
+            "reps": 23
+        },
+        "improvement_trend": [
+            52,
+            30,
+            62,
+            21,
+            31
+        ],
+        "cheat_flag": false,
+        "contact_number": "8452327764"
+    },
+    {
+        "id": 12,
+        "name": "Rohan Mehta",
+        "age": 14,
+        "gender": "Female",
+        "region": "Uttar Pradesh",
+        "sport_preference": "Table Tennis",
+        "fitness_scores": {
+            "situps": 37,
+            "vertical_jump": 33,
+            "endurance": 208
+        },
+        "overall_fitness_score": 12.13,
+        "explainability": {
+            "angles": "105\u00b0 hip angle",
+            "timings": "2.82s per rep",
+            "reps": 37
+        },
+        "improvement_trend": [
+            66,
+            67,
+            60,
+            24,
+            65
+        ],
+        "cheat_flag": false,
+        "contact_number": "6681669301"
+    },
+    {
+        "id": 13,
+        "name": "Aarav Verma",
+        "age": 18,
+        "gender": "Male",
+        "region": "Delhi",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 40,
+            "vertical_jump": 21,
+            "endurance": 217
+        },
+        "overall_fitness_score": 12.28,
+        "explainability": {
+            "angles": "119\u00b0 knee angle",
+            "timings": "2.34s per rep",
+            "reps": 40
+        },
+        "improvement_trend": [
+            75,
+            44,
+            63,
+            80,
+            44
+        ],
+        "cheat_flag": true,
+        "contact_number": "9768922738"
+    },
+    {
+        "id": 14,
+        "name": "Aditya Verma",
+        "age": 15,
+        "gender": "Female",
+        "region": "Maharashtra",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 22,
+            "endurance": 224
+        },
+        "overall_fitness_score": 12.46,
+        "explainability": {
+            "angles": "95\u00b0 knee angle",
+            "timings": "2.21s per rep",
+            "reps": 30
+        },
+        "improvement_trend": [
+            29,
+            56,
+            67,
+            42,
+            64
+        ],
+        "cheat_flag": true,
+        "contact_number": "9356263554"
+    },
+    {
+        "id": 15,
+        "name": "Reyansh Verma",
+        "age": 17,
+        "gender": "Male",
+        "region": "Delhi",
+        "sport_preference": "Badminton",
+        "fitness_scores": {
+            "situps": 22,
+            "vertical_jump": 33,
+            "endurance": 281
+        },
+        "overall_fitness_score": 15.48,
+        "explainability": {
+            "angles": "106\u00b0 hip angle",
+            "timings": "2.23s per rep",
+            "reps": 22
+        },
+        "improvement_trend": [
+            39,
+            61,
+            44,
+            59,
+            23
+        ],
+        "cheat_flag": false,
+        "contact_number": "7235856634"
+    },
+    {
+        "id": 16,
+        "name": "Aadhya Reddy",
+        "age": 17,
+        "gender": "Male",
+        "region": "Uttar Pradesh",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 22,
+            "vertical_jump": 26,
+            "endurance": 251
+        },
+        "overall_fitness_score": 13.77,
+        "explainability": {
+            "angles": "98\u00b0 knee angle",
+            "timings": "2.26s per rep",
+            "reps": 22
         },
         "improvement_trend": [
             72,
             35,
-            31,
-            80,
-            27
+            29,
+            47,
+            33
         ],
-        "cheat_flag": true
+        "cheat_flag": true,
+        "contact_number": "7658329337"
     },
     {
-        "id": 24,
-        "name": "Nisha Saxena",
-        "age": 22,
-        "gender": "Female",
-        "region": "Karnataka",
-        "sport_preference": "Wrestling",
-        "fitness_scores": {
-            "situps": 44,
-            "vertical_jump": 32,
-            "endurance": 843
-        },
-        "overall_fitness_score": 38.64,
-        "explainability": {
-            "angles": "120\u00b0 hip angle",
-            "timings": "4.50s per rep",
-            "reps": 44
-        },
-        "improvement_trend": [
-            74,
-            72,
-            22,
-            27,
-            52
-        ],
-        "cheat_flag": false
-    },
-    {
-        "id": 25,
-        "name": "Shruti Pandey",
-        "age": 12,
-        "gender": "Female",
-        "region": "Tamil Nadu",
+        "id": 17,
+        "name": "Kavya Gowda",
+        "age": 15,
+        "gender": "Male",
+        "region": "Maharashtra",
         "sport_preference": "Athletics",
         "fitness_scores": {
-            "situps": 27,
-            "vertical_jump": 54,
-            "endurance": 307
+            "situps": 35,
+            "vertical_jump": 21,
+            "endurance": 299
         },
-        "overall_fitness_score": 34.3,
+        "overall_fitness_score": 16.28,
         "explainability": {
-            "angles": "77\u00b0 hip angle",
-            "timings": "1.63s per rep",
-            "reps": 27
+            "angles": "116\u00b0 hip angle",
+            "timings": "2.44s per rep",
+            "reps": 35
+        },
+        "improvement_trend": [
+            55,
+            34,
+            74,
+            62,
+            64
+        ],
+        "cheat_flag": true,
+        "contact_number": "6721988711"
+    },
+    {
+        "id": 18,
+        "name": "Kavya Mehta",
+        "age": 15,
+        "gender": "Male",
+        "region": "Delhi",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 33,
+            "vertical_jump": 23,
+            "endurance": 234
+        },
+        "overall_fitness_score": 13.05,
+        "explainability": {
+            "angles": "108\u00b0 hip angle",
+            "timings": "2.36s per rep",
+            "reps": 33
+        },
+        "improvement_trend": [
+            73,
+            72,
+            44,
+            45,
+            39
+        ],
+        "cheat_flag": false,
+        "contact_number": "9311575976"
+    },
+    {
+        "id": 19,
+        "name": "Navya Gowda",
+        "age": 15,
+        "gender": "Male",
+        "region": "Kerala",
+        "sport_preference": "Cricket",
+        "fitness_scores": {
+            "situps": 29,
+            "vertical_jump": 23,
+            "endurance": 281
+        },
+        "overall_fitness_score": 15.32,
+        "explainability": {
+            "angles": "106\u00b0 hip angle",
+            "timings": "2.2s per rep",
+            "reps": 29
         },
         "improvement_trend": [
             38,
-            59,
+            76,
+            38,
+            48,
+            42
+        ],
+        "cheat_flag": false,
+        "contact_number": "8256847981"
+    },
+    {
+        "id": 20,
+        "name": "Riya Yadav",
+        "age": 14,
+        "gender": "Female",
+        "region": "Kerala",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 25,
+            "vertical_jump": 28,
+            "endurance": 238
+        },
+        "overall_fitness_score": 13.24,
+        "explainability": {
+            "angles": "98\u00b0 knee angle",
+            "timings": "2.99s per rep",
+            "reps": 25
+        },
+        "improvement_trend": [
+            80,
+            56,
+            37,
+            26,
+            57
+        ],
+        "cheat_flag": true,
+        "contact_number": "9199432446"
+    },
+    {
+        "id": 21,
+        "name": "Krishna Kulkarni",
+        "age": 16,
+        "gender": "Female",
+        "region": "Gujarat",
+        "sport_preference": "Hockey",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 27,
+            "endurance": 219
+        },
+        "overall_fitness_score": 12.36,
+        "explainability": {
+            "angles": "97\u00b0 hip angle",
+            "timings": "2.65s per rep",
+            "reps": 30
+        },
+        "improvement_trend": [
+            41,
             55,
+            20,
+            25,
+            78
+        ],
+        "cheat_flag": false,
+        "contact_number": "7550942236"
+    },
+    {
+        "id": 22,
+        "name": "Aadhya Sharma",
+        "age": 17,
+        "gender": "Female",
+        "region": "Rajasthan",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 23,
+            "vertical_jump": 34,
+            "endurance": 206
+        },
+        "overall_fitness_score": 11.78,
+        "explainability": {
+            "angles": "96\u00b0 knee angle",
+            "timings": "2.32s per rep",
+            "reps": 23
+        },
+        "improvement_trend": [
+            51,
+            71,
+            77,
+            29,
+            57
+        ],
+        "cheat_flag": false,
+        "contact_number": "8619843508"
+    },
+    {
+        "id": 23,
+        "name": "Reyansh Reddy",
+        "age": 15,
+        "gender": "Female",
+        "region": "Kerala",
+        "sport_preference": "Cricket",
+        "fitness_scores": {
+            "situps": 27,
+            "vertical_jump": 26,
+            "endurance": 203
+        },
+        "overall_fitness_score": 11.47,
+        "explainability": {
+            "angles": "111\u00b0 knee angle",
+            "timings": "2.49s per rep",
+            "reps": 27
+        },
+        "improvement_trend": [
+            45,
+            53,
+            66,
             69,
+            37
+        ],
+        "cheat_flag": false,
+        "contact_number": "6327985176"
+    },
+    {
+        "id": 24,
+        "name": "Reyansh Iyer",
+        "age": 15,
+        "gender": "Female",
+        "region": "Karnataka",
+        "sport_preference": "Badminton",
+        "fitness_scores": {
+            "situps": 25,
+            "vertical_jump": 24,
+            "endurance": 258
+        },
+        "overall_fitness_score": 14.12,
+        "explainability": {
+            "angles": "101\u00b0 knee angle",
+            "timings": "2.71s per rep",
+            "reps": 25
+        },
+        "improvement_trend": [
+            63,
+            22,
+            64,
+            65,
+            35
+        ],
+        "cheat_flag": false,
+        "contact_number": "8511849442"
+    },
+    {
+        "id": 25,
+        "name": "Arjun Iyer",
+        "age": 17,
+        "gender": "Male",
+        "region": "Uttar Pradesh",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 33,
+            "vertical_jump": 24,
+            "endurance": 284
+        },
+        "overall_fitness_score": 15.58,
+        "explainability": {
+            "angles": "116\u00b0 hip angle",
+            "timings": "2.73s per rep",
+            "reps": 33
+        },
+        "improvement_trend": [
+            56,
+            74,
+            48,
+            32,
+            27
+        ],
+        "cheat_flag": false,
+        "contact_number": "9351601554"
+    },
+    {
+        "id": 26,
+        "name": "Kavya Sharma",
+        "age": 18,
+        "gender": "Female",
+        "region": "Tamil Nadu",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 24,
+            "vertical_jump": 20,
+            "endurance": 251
+        },
+        "overall_fitness_score": 13.63,
+        "explainability": {
+            "angles": "111\u00b0 hip angle",
+            "timings": "2.66s per rep",
+            "reps": 24
+        },
+        "improvement_trend": [
+            69,
+            28,
+            20,
+            57,
             44
         ],
-        "cheat_flag": false
+        "cheat_flag": false,
+        "contact_number": "9670698499"
+    },
+    {
+        "id": 27,
+        "name": "Kavya Mehta",
+        "age": 18,
+        "gender": "Female",
+        "region": "Kerala",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 34,
+            "vertical_jump": 26,
+            "endurance": 253
+        },
+        "overall_fitness_score": 14.11,
+        "explainability": {
+            "angles": "100\u00b0 knee angle",
+            "timings": "2.35s per rep",
+            "reps": 34
+        },
+        "improvement_trend": [
+            25,
+            54,
+            24,
+            38,
+            39
+        ],
+        "cheat_flag": false,
+        "contact_number": "6605873185"
+    },
+    {
+        "id": 28,
+        "name": "Saanvi Sharma",
+        "age": 18,
+        "gender": "Female",
+        "region": "Kerala",
+        "sport_preference": "Cricket",
+        "fitness_scores": {
+            "situps": 21,
+            "vertical_jump": 32,
+            "endurance": 280
+        },
+        "overall_fitness_score": 15.38,
+        "explainability": {
+            "angles": "117\u00b0 hip angle",
+            "timings": "2.23s per rep",
+            "reps": 21
+        },
+        "improvement_trend": [
+            44,
+            48,
+            26,
+            68,
+            50
+        ],
+        "cheat_flag": false,
+        "contact_number": "8126813866"
+    },
+    {
+        "id": 29,
+        "name": "Pari Iyer",
+        "age": 16,
+        "gender": "Female",
+        "region": "Rajasthan",
+        "sport_preference": "Badminton",
+        "fitness_scores": {
+            "situps": 23,
+            "vertical_jump": 35,
+            "endurance": 257
+        },
+        "overall_fitness_score": 14.36,
+        "explainability": {
+            "angles": "90\u00b0 hip angle",
+            "timings": "2.53s per rep",
+            "reps": 23
+        },
+        "improvement_trend": [
+            25,
+            36,
+            74,
+            41,
+            69
+        ],
+        "cheat_flag": false,
+        "contact_number": "8199591696"
+    },
+    {
+        "id": 30,
+        "name": "Aditya Reddy",
+        "age": 14,
+        "gender": "Male",
+        "region": "Kerala",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 22,
+            "vertical_jump": 34,
+            "endurance": 284
+        },
+        "overall_fitness_score": 15.66,
+        "explainability": {
+            "angles": "96\u00b0 hip angle",
+            "timings": "2.93s per rep",
+            "reps": 22
+        },
+        "improvement_trend": [
+            20,
+            40,
+            64,
+            60,
+            26
+        ],
+        "cheat_flag": false,
+        "contact_number": "6345415017"
+    },
+    {
+        "id": 31,
+        "name": "Kavya Reddy",
+        "age": 16,
+        "gender": "Female",
+        "region": "Karnataka",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 40,
+            "vertical_jump": 25,
+            "endurance": 271
+        },
+        "overall_fitness_score": 15.1,
+        "explainability": {
+            "angles": "93\u00b0 hip angle",
+            "timings": "2.22s per rep",
+            "reps": 40
+        },
+        "improvement_trend": [
+            28,
+            59,
+            35,
+            23,
+            59
+        ],
+        "cheat_flag": false,
+        "contact_number": "8322680887"
+    },
+    {
+        "id": 32,
+        "name": "Navya Reddy",
+        "age": 14,
+        "gender": "Female",
+        "region": "Kerala",
+        "sport_preference": "Hockey",
+        "fitness_scores": {
+            "situps": 36,
+            "vertical_jump": 24,
+            "endurance": 216
+        },
+        "overall_fitness_score": 12.24,
+        "explainability": {
+            "angles": "104\u00b0 hip angle",
+            "timings": "2.57s per rep",
+            "reps": 36
+        },
+        "improvement_trend": [
+            52,
+            69,
+            52,
+            40,
+            36
+        ],
+        "cheat_flag": false,
+        "contact_number": "9083996909"
+    },
+    {
+        "id": 33,
+        "name": "Aditya Yadav",
+        "age": 18,
+        "gender": "Female",
+        "region": "Rajasthan",
+        "sport_preference": "Badminton",
+        "fitness_scores": {
+            "situps": 27,
+            "vertical_jump": 20,
+            "endurance": 296
+        },
+        "overall_fitness_score": 15.94,
+        "explainability": {
+            "angles": "115\u00b0 knee angle",
+            "timings": "2.68s per rep",
+            "reps": 27
+        },
+        "improvement_trend": [
+            59,
+            31,
+            67,
+            32,
+            65
+        ],
+        "cheat_flag": false,
+        "contact_number": "9597427102"
+    },
+    {
+        "id": 34,
+        "name": "Arjun Reddy",
+        "age": 18,
+        "gender": "Male",
+        "region": "Gujarat",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 38,
+            "vertical_jump": 21,
+            "endurance": 225
+        },
+        "overall_fitness_score": 12.64,
+        "explainability": {
+            "angles": "107\u00b0 hip angle",
+            "timings": "2.36s per rep",
+            "reps": 38
+        },
+        "improvement_trend": [
+            77,
+            32,
+            21,
+            64,
+            60
+        ],
+        "cheat_flag": false,
+        "contact_number": "9272480505"
+    },
+    {
+        "id": 35,
+        "name": "Aditya Mehta",
+        "age": 14,
+        "gender": "Male",
+        "region": "Maharashtra",
+        "sport_preference": "Hockey",
+        "fitness_scores": {
+            "situps": 33,
+            "vertical_jump": 22,
+            "endurance": 289
+        },
+        "overall_fitness_score": 15.77,
+        "explainability": {
+            "angles": "101\u00b0 hip angle",
+            "timings": "2.86s per rep",
+            "reps": 33
+        },
+        "improvement_trend": [
+            63,
+            71,
+            33,
+            71,
+            25
+        ],
+        "cheat_flag": false,
+        "contact_number": "6921709936"
+    },
+    {
+        "id": 36,
+        "name": "Ananya Naidu",
+        "age": 14,
+        "gender": "Female",
+        "region": "Rajasthan",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 28,
+            "vertical_jump": 25,
+            "endurance": 214
+        },
+        "overall_fitness_score": 12.01,
+        "explainability": {
+            "angles": "92\u00b0 hip angle",
+            "timings": "2.61s per rep",
+            "reps": 28
+        },
+        "improvement_trend": [
+            71,
+            40,
+            39,
+            26,
+            68
+        ],
+        "cheat_flag": true,
+        "contact_number": "8270875508"
+    },
+    {
+        "id": 37,
+        "name": "Krishna Yadav",
+        "age": 17,
+        "gender": "Male",
+        "region": "Tamil Nadu",
+        "sport_preference": "Kho-Kho",
+        "fitness_scores": {
+            "situps": 20,
+            "vertical_jump": 25,
+            "endurance": 258
+        },
+        "overall_fitness_score": 14.05,
+        "explainability": {
+            "angles": "91\u00b0 hip angle",
+            "timings": "2.44s per rep",
+            "reps": 20
+        },
+        "improvement_trend": [
+            61,
+            69,
+            61,
+            24,
+            64
+        ],
+        "cheat_flag": false,
+        "contact_number": "8181391864"
+    },
+    {
+        "id": 38,
+        "name": "Reyansh Sharma",
+        "age": 15,
+        "gender": "Female",
+        "region": "Tamil Nadu",
+        "sport_preference": "Table Tennis",
+        "fitness_scores": {
+            "situps": 35,
+            "vertical_jump": 30,
+            "endurance": 293
+        },
+        "overall_fitness_score": 16.25,
+        "explainability": {
+            "angles": "117\u00b0 knee angle",
+            "timings": "2.74s per rep",
+            "reps": 35
+        },
+        "improvement_trend": [
+            30,
+            26,
+            40,
+            64,
+            22
+        ],
+        "cheat_flag": false,
+        "contact_number": "7002634480"
+    },
+    {
+        "id": 39,
+        "name": "Prisha Kulkarni",
+        "age": 14,
+        "gender": "Male",
+        "region": "Gujarat",
+        "sport_preference": "Table Tennis",
+        "fitness_scores": {
+            "situps": 23,
+            "vertical_jump": 33,
+            "endurance": 211
+        },
+        "overall_fitness_score": 12.0,
+        "explainability": {
+            "angles": "111\u00b0 knee angle",
+            "timings": "2.45s per rep",
+            "reps": 23
+        },
+        "improvement_trend": [
+            39,
+            20,
+            33,
+            33,
+            75
+        ],
+        "cheat_flag": false,
+        "contact_number": "9135510401"
+    },
+    {
+        "id": 40,
+        "name": "Saanvi Sharma",
+        "age": 14,
+        "gender": "Female",
+        "region": "Gujarat",
+        "sport_preference": "Athletics",
+        "fitness_scores": {
+            "situps": 34,
+            "vertical_jump": 20,
+            "endurance": 277
+        },
+        "overall_fitness_score": 15.13,
+        "explainability": {
+            "angles": "108\u00b0 knee angle",
+            "timings": "2.95s per rep",
+            "reps": 34
+        },
+        "improvement_trend": [
+            36,
+            41,
+            44,
+            64,
+            62
+        ],
+        "cheat_flag": false,
+        "contact_number": "8584804094"
+    },
+    {
+        "id": 41,
+        "name": "Saanvi Iyer",
+        "age": 16,
+        "gender": "Female",
+        "region": "Karnataka",
+        "sport_preference": "Hockey",
+        "fitness_scores": {
+            "situps": 25,
+            "vertical_jump": 22,
+            "endurance": 230
+        },
+        "overall_fitness_score": 12.66,
+        "explainability": {
+            "angles": "94\u00b0 hip angle",
+            "timings": "2.43s per rep",
+            "reps": 25
+        },
+        "improvement_trend": [
+            73,
+            26,
+            62,
+            54,
+            70
+        ],
+        "cheat_flag": false,
+        "contact_number": "7649535035"
+    },
+    {
+        "id": 42,
+        "name": "Kavya Kulkarni",
+        "age": 16,
+        "gender": "Male",
+        "region": "Karnataka",
+        "sport_preference": "Cricket",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 32,
+            "endurance": 261
+        },
+        "overall_fitness_score": 14.61,
+        "explainability": {
+            "angles": "99\u00b0 knee angle",
+            "timings": "2.69s per rep",
+            "reps": 30
+        },
+        "improvement_trend": [
+            49,
+            45,
+            32,
+            46,
+            26
+        ],
+        "cheat_flag": false,
+        "contact_number": "8105527497"
+    },
+    {
+        "id": 43,
+        "name": "Aadhya Yadav",
+        "age": 15,
+        "gender": "Male",
+        "region": "Rajasthan",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 28,
+            "vertical_jump": 21,
+            "endurance": 231
+        },
+        "overall_fitness_score": 12.74,
+        "explainability": {
+            "angles": "110\u00b0 knee angle",
+            "timings": "2.94s per rep",
+            "reps": 28
+        },
+        "improvement_trend": [
+            28,
+            36,
+            41,
+            74,
+            79
+        ],
+        "cheat_flag": false,
+        "contact_number": "9066591832"
+    },
+    {
+        "id": 44,
+        "name": "Rohan Reddy",
+        "age": 17,
+        "gender": "Female",
+        "region": "Karnataka",
+        "sport_preference": "Badminton",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 20,
+            "endurance": 269
+        },
+        "overall_fitness_score": 14.65,
+        "explainability": {
+            "angles": "104\u00b0 hip angle",
+            "timings": "2.61s per rep",
+            "reps": 30
+        },
+        "improvement_trend": [
+            72,
+            47,
+            69,
+            71,
+            67
+        ],
+        "cheat_flag": false,
+        "contact_number": "9371479956"
+    },
+    {
+        "id": 45,
+        "name": "Vihaan Yadav",
+        "age": 18,
+        "gender": "Female",
+        "region": "Rajasthan",
+        "sport_preference": "Athletics",
+        "fitness_scores": {
+            "situps": 24,
+            "vertical_jump": 23,
+            "endurance": 293
+        },
+        "overall_fitness_score": 15.82,
+        "explainability": {
+            "angles": "100\u00b0 knee angle",
+            "timings": "2.27s per rep",
+            "reps": 24
+        },
+        "improvement_trend": [
+            64,
+            57,
+            43,
+            37,
+            34
+        ],
+        "cheat_flag": false,
+        "contact_number": "7067154038"
+    },
+    {
+        "id": 46,
+        "name": "Prisha Verma",
+        "age": 18,
+        "gender": "Male",
+        "region": "Kerala",
+        "sport_preference": "Table Tennis",
+        "fitness_scores": {
+            "situps": 32,
+            "vertical_jump": 23,
+            "endurance": 268
+        },
+        "overall_fitness_score": 14.73,
+        "explainability": {
+            "angles": "118\u00b0 hip angle",
+            "timings": "2.8s per rep",
+            "reps": 32
+        },
+        "improvement_trend": [
+            39,
+            47,
+            24,
+            63,
+            49
+        ],
+        "cheat_flag": false,
+        "contact_number": "8181681677"
+    },
+    {
+        "id": 47,
+        "name": "Vihaan Naidu",
+        "age": 15,
+        "gender": "Female",
+        "region": "Kerala",
+        "sport_preference": "Football",
+        "fitness_scores": {
+            "situps": 23,
+            "vertical_jump": 35,
+            "endurance": 285
+        },
+        "overall_fitness_score": 15.76,
+        "explainability": {
+            "angles": "90\u00b0 knee angle",
+            "timings": "2.6s per rep",
+            "reps": 23
+        },
+        "improvement_trend": [
+            34,
+            62,
+            34,
+            80,
+            72
+        ],
+        "cheat_flag": true,
+        "contact_number": "8066420861"
+    },
+    {
+        "id": 48,
+        "name": "Ishita Patil",
+        "age": 14,
+        "gender": "Female",
+        "region": "Karnataka",
+        "sport_preference": "Table Tennis",
+        "fitness_scores": {
+            "situps": 23,
+            "vertical_jump": 30,
+            "endurance": 260
+        },
+        "overall_fitness_score": 14.36,
+        "explainability": {
+            "angles": "115\u00b0 knee angle",
+            "timings": "2.77s per rep",
+            "reps": 23
+        },
+        "improvement_trend": [
+            26,
+            50,
+            64,
+            77,
+            70
+        ],
+        "cheat_flag": false,
+        "contact_number": "9314635957"
+    },
+    {
+        "id": 49,
+        "name": "Sai Sharma",
+        "age": 15,
+        "gender": "Male",
+        "region": "Uttar Pradesh",
+        "sport_preference": "Basketball",
+        "fitness_scores": {
+            "situps": 38,
+            "vertical_jump": 21,
+            "endurance": 257
+        },
+        "overall_fitness_score": 14.24,
+        "explainability": {
+            "angles": "92\u00b0 hip angle",
+            "timings": "2.82s per rep",
+            "reps": 38
+        },
+        "improvement_trend": [
+            65,
+            61,
+            64,
+            45,
+            49
+        ],
+        "cheat_flag": false,
+        "contact_number": "9684815420"
+    },
+    {
+        "id": 50,
+        "name": "Vihaan Naidu",
+        "age": 14,
+        "gender": "Male",
+        "region": "Tamil Nadu",
+        "sport_preference": "Table Tennis",
+        "fitness_scores": {
+            "situps": 30,
+            "vertical_jump": 28,
+            "endurance": 278
+        },
+        "overall_fitness_score": 15.34,
+        "explainability": {
+            "angles": "117\u00b0 knee angle",
+            "timings": "2.57s per rep",
+            "reps": 30
+        },
+        "improvement_trend": [
+            78,
+            38,
+            59,
+            29,
+            54
+        ],
+        "cheat_flag": false,
+        "contact_number": "6178360999"
     }
 ]

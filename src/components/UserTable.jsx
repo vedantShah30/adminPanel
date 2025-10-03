@@ -1,0 +1,53 @@
+import React from "react";
+import {
+  Table,
+  TableHead,
+  TableRow,
+  TableCell,
+  TableBody,
+  Button,
+  Paper,
+} from "@mui/material";
+import { flexRender } from "@tanstack/react-table";
+import { exportToCSV } from "../utils/exportToCSV";
+
+export default function UserTable({ table, filteredUsers }) {
+  return (
+    <Paper sx={{ p: 2 }}>
+      <Button
+        variant="outlined"
+        sx={{ mb: 2 }}
+        onClick={() => exportToCSV(filteredUsers)}
+      >
+        Export CSV
+      </Button>
+      <Table>
+        <TableHead>
+          {table.getHeaderGroups().map((hg) => (
+            <TableRow key={hg.id}>
+              {hg.headers.map((header) => (
+                <TableCell key={header.id}>
+                  {flexRender(
+                    header.column.columnDef.header,
+                    header.getContext()
+                  )}
+                </TableCell>
+              ))}
+            </TableRow>
+          ))}
+        </TableHead>
+        <TableBody>
+          {table.getRowModel().rows.map((row) => (
+            <TableRow key={row.id}>
+              {row.getVisibleCells().map((cell) => (
+                <TableCell key={cell.id}>
+                  {flexRender(cell.column.columnDef.cell, cell.getContext())}
+                </TableCell>
+              ))}
+            </TableRow>
+          ))}
+        </TableBody>
+      </Table>
+    </Paper>
+  );
+}
