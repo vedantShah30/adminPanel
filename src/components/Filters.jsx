@@ -89,22 +89,6 @@ export default function Filters({ filters, setFilters, view, setView, users }) {
       </Grid>
 
       {/* Sports Preference */}
-      {/* <Grid item xs={12} md={3}>
-        <FormControl fullWidth>
-            <InputLabel>Sport</InputLabel>
-            <Select
-            value={filters.sport}
-            onChange={(e) => setFilters({ ...filters, sport: e.target.value })}
-            >
-            <MenuItem value="All">All</MenuItem>
-            {[...new Set(users.map((u) => u.sport_preference))].map((s) => (
-                <MenuItem key={s} value={s}>
-                {s}
-                </MenuItem>
-            ))}
-            </Select>
-        </FormControl>
-        </Grid> */}
         <Grid item xs={12} md={3}>
             <TextField
                 fullWidth size="small"

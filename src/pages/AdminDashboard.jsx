@@ -109,7 +109,7 @@ export default function AdminDashboard() {
       {view === "table" ? (
         <UserTable table={table} filteredUsers={filteredUsers} />
       ) : (
-        <Grid container marginLeft={18} spacing={3}>
+        <Grid container marginLeft={16} spacing={3}>
           {filteredUsers.map((u) => (
             <Grid item xs={12} sm={6} md={4} key={u.id}>
               <UserCard u={u} />
