@@ -26,8 +26,16 @@ export default function UserTable({ table, filteredUsers }) {
           {table.getHeaderGroups().map((hg) => (
             <TableRow key={hg.id}>
               {hg.headers.map((header) => (
-                <TableCell key={header.id} sx={{ fontWeight: "bold" }}>
+                <TableCell
+                  key={header.id}
+                  sx={{ fontWeight: "bold", cursor: header.column.getCanSort() ? "pointer" : "default" }}
+                  onClick={header.column.getToggleSortingHandler()}
+                >
                   {flexRender(header.column.columnDef.header, header.getContext())}
+                  {{
+                    asc: " 🔼",
+                    desc: " 🔽",
+                  }[header.column.getIsSorted()] ?? null}
                 </TableCell>
               ))}
             </TableRow>

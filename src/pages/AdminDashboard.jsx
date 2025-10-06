@@ -21,6 +21,7 @@ import UserCard from "../components/UserCard";
 
 export default function AdminDashboard() {
   const [users, setUsers] = useState([]);
+  const [sorting, setSorting] = useState([]);
   const [filters, setFilters] = useState({
     threshold: 0,
     gender: "All",
@@ -57,7 +58,7 @@ export default function AdminDashboard() {
     { header: "Gender", accessorKey: "gender" },
     { header: "Region", accessorKey: "region" },
     { header: "Sport", accessorKey: "sport_preference" },
-    { header: "Score", accessorKey: "overall_fitness_score" },
+    { header: "Score", accessorKey: "overall_fitness_score", enableSorting: true },
     {
       header: "Status",
       accessorKey: "cheat_flag",
@@ -68,6 +69,10 @@ export default function AdminDashboard() {
   const table = useReactTable({
     data: filteredUsers,
     columns,
+    state: {
+      sorting,
+    },
+    onSortingChange: setSorting,
     getCoreRowModel: getCoreRowModel(),
     getSortedRowModel: getSortedRowModel(),
   });
