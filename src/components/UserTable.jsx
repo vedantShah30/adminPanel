@@ -21,24 +21,28 @@ export default function UserTable({ table, filteredUsers }) {
       >
         Export CSV
       </Button>
-      <Table>
-        <TableHead>
+      <Table sx={{ borderRadius: 2, overflow: "hidden" }}>
+        <TableHead sx={{ bgcolor: "#e3f2fd" }}>
           {table.getHeaderGroups().map((hg) => (
             <TableRow key={hg.id}>
               {hg.headers.map((header) => (
-                <TableCell key={header.id}>
-                  {flexRender(
-                    header.column.columnDef.header,
-                    header.getContext()
-                  )}
+                <TableCell key={header.id} sx={{ fontWeight: "bold" }}>
+                  {flexRender(header.column.columnDef.header, header.getContext())}
                 </TableCell>
               ))}
             </TableRow>
           ))}
         </TableHead>
+
         <TableBody>
-          {table.getRowModel().rows.map((row) => (
-            <TableRow key={row.id}>
+          {table.getRowModel().rows.map((row, index) => (
+            <TableRow
+              key={row.id}
+              sx={{
+                bgcolor: index % 2 === 0 ? "#fafafa" : "white",
+                "&:hover": { bgcolor: "#f0f7ff" },
+              }}
+            >
               {row.getVisibleCells().map((cell) => (
                 <TableCell key={cell.id}>
                   {flexRender(cell.column.columnDef.cell, cell.getContext())}

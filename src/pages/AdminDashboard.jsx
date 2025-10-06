@@ -1,6 +1,14 @@
 import React, { useState, useEffect } from "react";
 import usersData from "../../dummy.json";
-import { Typography, Grid, Box } from "@mui/material";
+import {
+  Box,
+  Typography,
+  Container,
+  Divider,
+  Grid,
+  Paper,
+} from "@mui/material";
+
 import {
   useReactTable,
   getCoreRowModel,
@@ -35,10 +43,11 @@ export default function AdminDashboard() {
       (filters.region === "All" || u.region === filters.region) &&
       (filters.flagged === "All" ||
         (filters.flagged === "Flagged" && u.cheat_flag) ||
-        (filters.flagged === "Verified" && !u.cheat_flag)) && 
-        // (filters.sport === "All" || u.sport_preference === filters.sport)
-        (filters.sport === "All" || 
-            u.sport_preference.toLowerCase().includes(filters.sport.toLowerCase()))
+        (filters.flagged === "Verified" && !u.cheat_flag)) &&
+      (filters.sport === "All" ||
+        u.sport_preference
+          .toLowerCase()
+          .includes(filters.sport.toLowerCase()))
     );
   });
 
@@ -64,30 +73,45 @@ export default function AdminDashboard() {
   });
 
   return (
-    <Box p={4}>
-      <Typography variant="h4" fontWeight="bold" gutterBottom>
-        Athlete Dashboard
-      </Typography>
+    <Container
+      maxWidth="xl"
+      sx={{ py: 4, bgcolor: "#f8fafc", minHeight: "100vh" }}
+    >
+      {/* Header */}
+      <Box textAlign="center" mb={4} ml>
+        <Typography variant="h4" fontWeight="bold" color="primary.main">
+          🏋️ Athlete Performance Dashboard
+        </Typography>
+        <Typography variant="subtitle1" color="text.secondary">
+          Monitor, Filter, and Analyze Athlete Fitness Data
+        </Typography>
+      </Box>
 
-      <Filters
-        filters={filters}
-        setFilters={setFilters}
-        view={view}
-        setView={setView}
-        users={users}
-      />
+      {/* Filters Panel */}
+      <Paper sx={{ p: 3, borderRadius: 3, boxShadow: 2, mb: 3, mx: 10 }}>
+        <Filters
+          filters={filters}
+          setFilters={setFilters}
+          view={view}
+          setView={setView}
+          users={users}
+        />
+      </Paper>
 
+      <Divider sx={{ mb: 3 }} />
+
+      {/* Table or Card View */}
       {view === "table" ? (
         <UserTable table={table} filteredUsers={filteredUsers} />
       ) : (
-        <Grid container spacing={3}>
+        <Grid container marginLeft={18} spacing={3}>
           {filteredUsers.map((u) => (
-            <Grid item xs={12} md={4} key={u.id}>
+            <Grid item xs={12} sm={6} md={4} key={u.id}>
               <UserCard u={u} />
             </Grid>
           ))}
         </Grid>
       )}
-    </Box>
+    </Container>
   );
 }

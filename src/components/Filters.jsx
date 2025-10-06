@@ -12,48 +12,52 @@ import {
 export default function Filters({ filters, setFilters, view, setView, users }) {
   return (
     <Grid container spacing={2} sx={{ mb: 3 }}>
-      {/* Min Score */}
-      <Grid item xs={12} md={2}>
-        <TextField
-          fullWidth
-          type="number"
-          label="Min Score"
-          value={filters.threshold}
-          onChange={(e) =>
-            setFilters({ ...filters, threshold: Number(e.target.value) })
-          }
-        />
-      </Grid>
+        {/* Min Score */}
+        <Grid item xs={12} md={2}>
+          <TextField
+            fullWidth
+            type="number"
+            label="Min Score"
+            value={filters.threshold}
+            variant="outlined"
+            size="small"
+            onChange={(e) =>
+              setFilters({ ...filters, threshold: Number(e.target.value) })
+            }
+          />
+        </Grid>
         {/* Max Age*/ }
         <Grid item xs={12} md={2}>
-            <TextField
-                fullWidth
-                type="number"
-                label="Max Age"
-                value={filters.maxAge}
-                onChange={(e) =>
-                setFilters({ ...filters, maxAge: Number(e.target.value) })
-                }
-            />
+          <TextField
+            fullWidth
+            type="number"
+            label="Max Age"
+            value={filters.maxAge}
+            variant="outlined"
+            size="small"
+            onChange={(e) =>
+              setFilters({ ...filters, maxAge: Number(e.target.value) })
+            }
+          />
         </Grid>
-      {/* Gender */}
-      <Grid item xs={12} md={2}>
-        <FormControl fullWidth>
-          <InputLabel>Gender</InputLabel>
-          <Select
-            value={filters.gender}
-            onChange={(e) => setFilters({ ...filters, gender: e.target.value })}
-          >
-            <MenuItem value="All">All</MenuItem>
-            <MenuItem value="Male">Male</MenuItem>
-            <MenuItem value="Female">Female</MenuItem>
-          </Select>
-        </FormControl>
-      </Grid>
+        {/* Gender */}
+        <Grid item xs={12} md={2}>
+          <FormControl fullWidth size="small">
+            <InputLabel>Gender</InputLabel>
+            <Select
+              value={filters.gender}
+              onChange={(e) => setFilters({ ...filters, gender: e.target.value })}
+            >
+              <MenuItem value="All">All</MenuItem>
+              <MenuItem value="Male">Male</MenuItem>
+              <MenuItem value="Female">Female</MenuItem>
+            </Select>
+          </FormControl>
+        </Grid>
 
       {/* Region */}
       <Grid item xs={12} md={3}>
-        <FormControl fullWidth>
+        <FormControl fullWidth size="small">
           <InputLabel>Region</InputLabel>
           <Select
             value={filters.region}
@@ -71,7 +75,7 @@ export default function Filters({ filters, setFilters, view, setView, users }) {
 
       {/* Status */}
       <Grid item xs={12} md={3}>
-        <FormControl fullWidth>
+        <FormControl fullWidth size="small">
           <InputLabel>Status</InputLabel>
           <Select
             value={filters.flagged}
@@ -103,7 +107,7 @@ export default function Filters({ filters, setFilters, view, setView, users }) {
         </Grid> */}
         <Grid item xs={12} md={3}>
             <TextField
-                fullWidth
+                fullWidth size="small"
                 label="Search by Sport"
                 value={filters.sport}
                 onChange={(e) =>
@@ -116,7 +120,7 @@ export default function Filters({ filters, setFilters, view, setView, users }) {
         <Button
           variant="contained"
           onClick={() => setView(view === "card" ? "table" : "card")}
-          fullWidth
+          fullWidth size="small"
         >
           Switch to {view === "card" ? "Table" : "Card"} View
         </Button>
